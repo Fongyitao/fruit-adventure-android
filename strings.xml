@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">摘水果</string>
+    <string name="hint_server">输入电脑地址，例如 192.168.1.10:3000</string>
+    <string name="btn_connect">连接</string>
+</resources>
